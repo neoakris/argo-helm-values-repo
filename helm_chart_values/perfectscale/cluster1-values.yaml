@@ -1,0 +1,8 @@
+secret:
+  create: true
+  clientSecret: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxxx
+  clientId: xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxxx
+settings:
+  clusterName: replace-this-value-with-your-clusters-name #<-- this is a mandatory parameter
+  corootNodeAgent: 
+    enabled: true #when true, deploys a daemonset to collect JVM and other metrics using eBPF
